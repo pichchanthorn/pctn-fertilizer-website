@@ -12,6 +12,7 @@ Customers can explore products and contact the business directly via phone or Te
 - Vanilla JavaScript
 
 ## 📂 Project Structure
+```
 
 pctn-ecommerce/
 │
@@ -24,6 +25,7 @@ pctn-ecommerce/
 ├── css/style.css
 └── js/script.js
 
+```
 
 ## 🎯 Features
 - Responsive design
@@ -41,5 +43,3 @@ Can be deployed using:
 ---
 
 © 2026 PCTN Fertilizer Shop
-```
-​
