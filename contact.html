@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PCTN Fertilizer Shop | Contact</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="PCTN Fertilizer Shop">
+        <span class="brand-mark">🌱</span>
+        <span>PCTN Fertilizer Shop</span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav>
+        <ul class="nav-links" data-nav-links>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section page-hero reveal">
+    <div class="container page-grid contact-intro">
+      <div>
+        <p class="eyebrow">Get In Touch</p>
+        <h1>Let’s Discuss Your Farm Requirements</h1>
+        <p class="lead">Speak with our team for product availability, volume planning, and delivery coordination.</p>
+        <div class="button-row mt-lg">
+          <a href="https://t.me/pctnfertilizer" class="btn btn-accent" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="tel:+85512345678" class="btn btn-primary">Call +855 12 345 678</a>
+        </div>
+      </div>
+      <aside class="contact-note">
+        <h3>Business Hours</h3>
+        <p>Mon - Sat: 8:00 AM to 6:00 PM</p>
+        <p>Sunday: By appointment</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section layered reveal" style="padding-top: 1rem;">
+    <div class="container contact-layout custom">
+      <article class="info-panel">
+        <h2>Visit Our Location</h2>
+        <p>Phnom Penh, Cambodia</p>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps?q=Phnom+Penh,+Cambodia&output=embed"
+            width="100%"
+            height="320"
+            style="border:0;"
+            loading="lazy"
+            title="PCTN Fertilizer Shop Location"></iframe>
+        </div>
+      </article>
+
+      <article class="info-panel form-panel">
+        <h2>Send an Inquiry</h2>
+        <form id="contactForm" class="contact-form" action="#" method="post">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+          <p id="formStatus" class="status-text" aria-live="polite"></p>
+        </form>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>PCTN Fertilizer Shop</h4>
+        <p>Professional fertilizer supply focused on healthier soils and stronger harvest outcomes.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="products.html">Products</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Phone: +855 12 345 678</p>
+        <p><a href="https://t.me/pctnfertilizer" target="_blank" rel="noopener noreferrer">Telegram: @pctnfertilizer</a></p>
+        <p>Phnom Penh, Cambodia</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> PCTN Fertilizer Shop. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
